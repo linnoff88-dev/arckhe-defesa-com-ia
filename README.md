@@ -1,6 +1,6 @@
 # 🛡️ Defesa com IA
 
-[![Defesa com IA: qual ferramenta de segurança serve para você?](guia/assets/banner.jpg)](https://inematds.github.io/defesa-com-ia/guia/)
+[![Defesa com IA: qual ferramenta de segurança serve para você?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-defesa-com-ia/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Um kit gratuito para quem cuida dos computadores de uma empresa e não tem equip
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/defesa-com-ia/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-defesa-com-ia/guia/**
 
 ## Para começar: cole este pedido na sua IA
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/defesa-com-ia (o README e a pasta defesa). Me explique em linguagem simples o que cada uma das seis ferramentas faz e onde ela para. Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes, me faça as perguntas da escolha uma por vez (inclusive quantos GB de dados de segurança por dia, se houver verba) e me explique o resultado. Depois rode a simulação nos dois modos.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-defesa-com-ia (o README e a pasta defesa). Me explique em linguagem simples o que cada uma das seis ferramentas faz e onde ela para. Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes, me faça as perguntas da escolha uma por vez (inclusive quantos GB de dados de segurança por dia, se houver verba) e me explique o resultado. Depois rode a simulação nos dois modos.
 ```
 
 ## Comparação (consultada em 22/12/2026)
@@ -40,7 +40,7 @@ Preço do Cortex XSIAM: a Palo Alto trabalha com proposta. Uma [lista pública d
 Python 3.10 ou mais novo, sem dependências, sem internet e sem chamada de IA. Testado em Linux.
 
 ```bash
-git clone https://github.com/inematds/defesa-com-ia
+git clone https://github.com/linnoff88-dev/arckhe-defesa-com-ia
 cd defesa-com-ia
 python3 -m unittest discover -s tests
 ```

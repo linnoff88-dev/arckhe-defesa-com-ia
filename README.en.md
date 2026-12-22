@@ -1,6 +1,6 @@
 # 🛡️ AI Defense
 
-[![AI Defense: Which security tool is right for you?](guia/assets/banner-en.jpg)](https://inematds.github.io/defesa-com-ia/guia/en/)
+[![AI Defense: Which security tool is right for you?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-defesa-com-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ A free kit for anyone who manages a company's computers without a security team.
 
 ## 📖 User guide
 
-Read the full guide (landing page and walkthrough) at **https://inematds.github.io/defesa-com-ia/guia/en/**
+Read the full guide (landing page and walkthrough) at **https://linnoff88-dev.github.io/arckhe-defesa-com-ia/guia/en/**
 
 ## Get started by pasting this prompt into your AI assistant
 
 Open Claude Code or Codex in a folder of your own and paste:
 
 ```text
-Read the repository at https://github.com/inematds/defesa-com-ia (the README and the defesa folder). Explain in plain language what each of the six tools does and where its limits are. Don't install or change anything until I say yes. Once I say yes, download the kit, run the tests, ask me the questions for choosing a tool one at a time (including how many GB of security data we generate per day, if there's a budget), and explain the result. Then run the simulation in both modes.
+Read the repository at https://github.com/linnoff88-dev/arckhe-defesa-com-ia (the README and the defesa folder). Explain in plain language what each of the six tools does and where its limits are. Don't install or change anything until I say yes. Once I say yes, download the kit, run the tests, ask me the questions for choosing a tool one at a time (including how many GB of security data we generate per day, if there's a budget), and explain the result. Then run the simulation in both modes.
 ```
 
 ## Comparison (checked on 22/12/2026)
@@ -40,7 +40,7 @@ Palo Alto provides Cortex XSIAM pricing by quote. A [public UK government price 
 Python 3.10 or later. No dependencies, internet access, or AI calls required. Tested on Linux.
 
 ```bash
-git clone https://github.com/inematds/defesa-com-ia
+git clone https://github.com/linnoff88-dev/arckhe-defesa-com-ia
 cd defesa-com-ia
 python3 -m unittest discover -s tests
 ```

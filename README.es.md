@@ -1,6 +1,6 @@
 # 🛡️ Defensa con IA
 
-[![Defensa con IA: ¿qué herramienta de seguridad te conviene?](guia/assets/banner-es.jpg)](https://inematds.github.io/defesa-com-ia/guia/es/)
+[![Defensa con IA: ¿qué herramienta de seguridad te conviene?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-defesa-com-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Un kit gratuito para quienes se ocupan de los equipos informáticos de una empre
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio + instrucciones paso a paso) en **https://inematds.github.io/defesa-com-ia/guia/es/**
+Guía completa (página de inicio + instrucciones paso a paso) en **https://linnoff88-dev.github.io/arckhe-defesa-com-ia/guia/es/**
 
 ## Para empezar: pega esta solicitud en tu IA
 
 Abre Claude Code o Codex en una carpeta tuya y pega lo siguiente.
 
 ```text
-Lee el repositorio https://github.com/inematds/defesa-com-ia (el README y la carpeta defesa). Explícame en lenguaje sencillo qué hace cada una de las seis herramientas y cuáles son sus límites. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit, ejecuta las pruebas, hazme las preguntas para elegir una herramienta de una en una (incluida la de cuántos GB de datos de seguridad se generan al día, si hay presupuesto) y explícame el resultado. Después, ejecuta la simulación en los dos modos.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-defesa-com-ia (el README y la carpeta defesa). Explícame en lenguaje sencillo qué hace cada una de las seis herramientas y cuáles son sus límites. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit, ejecuta las pruebas, hazme las preguntas para elegir una herramienta de una en una (incluida la de cuántos GB de datos de seguridad se generan al día, si hay presupuesto) y explícame el resultado. Después, ejecuta la simulación en los dos modos.
 ```
 
 ## Comparación (consultada el 22/12/2026)
@@ -40,7 +40,7 @@ Palo Alto ofrece Cortex XSIAM mediante presupuestos personalizados. Una [lista p
 Python 3.10 o posterior, sin dependencias, sin conexión a internet y sin llamadas a servicios de IA. Probado en Linux.
 
 ```bash
-git clone https://github.com/inematds/defesa-com-ia
+git clone https://github.com/linnoff88-dev/arckhe-defesa-com-ia
 cd defesa-com-ia
 python3 -m unittest discover -s tests
 ```
